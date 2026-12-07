@@ -1,0 +1,158 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: #101426;
+    color: white;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+}
+
+.game-container {
+    width: 100%;
+    max-width: 370px;
+    text-align: center;
+}
+
+h1 {
+    color: #54e6ff;
+    font-size: 36px;
+    letter-spacing: 5px;
+    margin: 5px 0 20px;
+}
+
+.game-info {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.info-box {
+    background: #202943;
+    border: 1px solid #344363;
+    border-radius: 10px;
+    padding: 10px 5px;
+    flex: 1;
+}
+
+.info-box span {
+    display: block;
+    color: #9eafca;
+    font-size: 11px;
+    margin-bottom: 5px;
+}
+
+.info-box strong {
+    font-size: 20px;
+    color: #54e6ff;
+}
+
+.board-wrapper {
+    position: relative;
+    width: 300px;
+    max-width: 100%;
+    margin: auto;
+    border: 3px solid #54e6ff;
+    border-radius: 5px;
+    overflow: hidden;
+    background: #080d1c;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(8, 13, 28, 0.91);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+}
+
+.overlay.hidden {
+    display: none;
+}
+
+.overlay h2 {
+    color: #54e6ff;
+    font-size: 30px;
+}
+
+.overlay p {
+    color: #d4def0;
+}
+
+button {
+    border: none;
+    border-radius: 10px;
+    background: #54e6ff;
+    color: #101426;
+    font-weight: bold;
+    cursor: pointer;
+    touch-action: manipulation;
+}
+
+button:active {
+    transform: scale(0.94);
+}
+
+#start-btn {
+    padding: 13px 28px;
+    font-size: 17px;
+    margin-top: 10px;
+}
+
+.controls {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.controls button {
+    height: 55px;
+    font-size: 25px;
+}
+
+.restart-btn {
+    width: 100%;
+    padding: 14px;
+    margin-top: 14px;
+    font-size: 16px;
+    background: #a78bfa;
+}
+
+.hint {
+    color: #9eafca;
+    font-size: 12px;
+    line-height: 1.5;
+    margin-top: 16px;
+}
+
+@media (max-width: 350px) {
+    .board-wrapper {
+        width: 100%;
+    }
+
+    .controls button {
+        height: 48px;
+    }
+
+    h1 {
+        font-size: 29px;
+    }
+}
