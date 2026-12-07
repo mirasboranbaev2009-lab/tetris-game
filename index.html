@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой Тетрис</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="game-container">
+        <h1>🎮 TETRIS</h1>
+
+        <div class="game-info">
+            <div class="info-box">
+                <span>СЧЁТ</span>
+                <strong id="score">0</strong>
+            </div>
+            <div class="info-box">
+                <span>РЕКОРД</span>
+                <strong id="best">0</strong>
+            </div>
+            <div class="info-box">
+                <span>УРОВЕНЬ</span>
+                <strong id="level">1</strong>
+            </div>
+        </div>
+
+        <div class="board-wrapper">
+            <canvas id="game" width="300" height="600"></canvas>
+            <div id="overlay" class="overlay">
+                <h2 id="message">ТЕТРИС</h2>
+                <p id="message-text">Готов начать игру?</p>
+                <button id="start-btn">Играть</button>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="left">◀</button>
+            <button id="rotate">↻</button>
+            <button id="right">▶</button>
+            <button id="down">▼</button>
+        </div>
+
+        <button id="restart" class="restart-btn">Играть снова</button>
+        <p class="hint">← → движение, ↑ поворот, ↓ ускорение. Пробел — пауза.</p>
+    </main>
+
+    <script src="game.js"></script>
+</body>
+</html>
